@@ -12,10 +12,13 @@
     <div class="wrapper">
         <i class="fa-solid fa-circle-question"></i>
         <h2 class="question">Would you go to a date?</h2>
-        <div class="btn-group">
-            <button class="yes-btn">Yes</button>
-            <button class="no-btn">No</button>
-        </div>
+        <form action="https://formspree.io/f/xzbnvvop" method="POST">
+            <div class="btn-group">
+                <button type="submit" class="yes-btn" name="answer" value="Yes">Yes</button>
+                <button type="submit" class="no-btn" name="answer" value="No">No</button>
+            </div>
+        </form>
+        
     </div>
     <script src="script.js"></script>
 </body>
